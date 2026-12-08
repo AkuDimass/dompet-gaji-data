@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:41:25.459Z",
+  "updatedAt": "2026-12-08T17:41:52.921Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
     {"id":1796750670060,"nama":"Tabungan","nom":10000000}
@@ -7,7 +7,7 @@
   "bills": [],
   "target": {"id":1796750670060,"nama":"Tabungan","nom":10000000},
   "data": [
-    {"id":1796751685064,"jenis":"out","nom":20000,"ket":"Di pinjem mona","kat":"Kebutuhan","subKat":"Makan","account":"E-Wallet","tgl":"2026-12-08"},
+    {"id":1796751685064,"jenis":"out","nom":20000,"ket":"Di pinjem mona","kat":"Kebutuhan","subKat":"Lainnya","account":"E-Wallet","tgl":"2026-12-08"},
     {"id":1796751612826,"jenis":"out","nom":21500,"ket":"Mr dad","kat":"Kebutuhan","subKat":"Makan","account":"E-Wallet","tgl":"2026-12-08"},
     {"id":1796751547330,"jenis":"out","nom":11000,"ket":"Beli eskrim","kat":"Kebutuhan","subKat":"Makan","account":"Cash","tgl":"2026-12-08"},
     {"id":1796751044574,"jenis":"out","nom":4300,"ket":"Beli golda","kat":"Kebutuhan","subKat":"Jajan","account":"Cash","tgl":"2026-12-08"},
