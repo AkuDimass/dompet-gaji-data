@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-08T17:25:23.923Z",
+  "updatedAt": "2026-12-08T17:26:09.123Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
-    {"id":1796750670060,"nama":"Tabungan","nom":1000000}
+    {"id":1796750670060,"nama":"Tabungan","nom":10000000}
   ],
   "bills": [],
-  "target": {"id":1796750670060,"nama":"Tabungan","nom":1000000},
+  "target": {"id":1796750670060,"nama":"Tabungan","nom":10000000},
   "data": [
     {"id":1796750670061,"jenis":"out","nom":200000,"ket":"Tutup Buku 2026-12 → Tabungan Tutup Buku","kat":"Tabungan","subKat":"Target Nabung","targetId":1796750670060,"tgl":"2026-12-09","archived":true},
     {"id":1796750654856,"jenis":"in","nom":200000,"ket":"Tabungan sebelumnya","splitMode":"direct","directTo":"Tabungan","ratios":null,"kat":"100% → Tabungan","account":"Bank","tgl":"2026-12-09","archived":true}
