@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:23:06.546Z",
+  "updatedAt": "2026-12-08T14:49:20.603Z",
   "settings": {
     "ratios": {
       "Kebutuhan": 50,
@@ -7,7 +7,10 @@
       "Tabungan": 20
     },
     "theme": "emerald",
-    "payday": 25
+    "payday": 25,
+    "pinHash": "58d438a938f27b35",
+    "pinLen": 6,
+    "pinDisabled": false
   },
   "targets": [
     {
@@ -17,7 +20,6 @@
     }
   ],
   "bills": [],
-  "debts": [],
   "target": {
     "id": 1796736193246,
     "nama": "tabungan",
