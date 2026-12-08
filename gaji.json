@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-08T16:03:55.377Z",
-  "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"emerald","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
+  "updatedAt": "2026-12-08T16:03:57.569Z",
+  "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
     {"id":1796745468143,"nama":"tabungan","nom":10000000}
   ],
