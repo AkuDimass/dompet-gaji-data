@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:55:01.582Z",
+  "updatedAt": "2026-12-08T14:55:31.978Z",
   "settings": {
     "ratios": {
       "Kebutuhan": 50,
@@ -16,6 +16,16 @@
   "bills": [],
   "target": null,
   "data": [
+    {
+      "id": 1796741731450,
+      "jenis": "out",
+      "nom": 5000,
+      "ket": "Pengeluaran",
+      "kat": "Kebutuhan",
+      "subKat": "Jajan",
+      "account": "E-Wallet",
+      "tgl": "2026-12-08"
+    },
     {
       "id": 1796741701026,
       "jenis": "acct_move",
