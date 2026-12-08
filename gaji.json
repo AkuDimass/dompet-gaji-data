@@ -1,19 +1,10 @@
 {
-  "updatedAt": "2026-12-08T15:00:32.024Z",
-  "settings": {
-    "ratios": {
-      "Kebutuhan": 50,
-      "Keinginan": 30,
-      "Tabungan": 20
-    },
-    "theme": "emerald",
-    "payday": 25,
-    "pinHash": "58d438a938f27b35",
-    "pinLen": 6,
-    "pinDisabled": false
-  },
+  "updatedAt": "2026-12-08T15:06:43.936Z",
+  "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"emerald","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [],
   "bills": [],
   "target": null,
-  "data": []
+  "data": [
+    {"id":1796742403380,"jenis":"in","nom":1000000,"ket":"Gaji / Pemasukan","splitMode":"split","directTo":null,"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"kat":"50/30/20","account":"Bank","tgl":"2026-12-08"}
+  ]
 }
