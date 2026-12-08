@@ -1,10 +1,12 @@
 {
-  "updatedAt": "2026-12-08T16:58:19.047Z",
+  "updatedAt": "2026-12-08T16:58:31.280Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
     {"id":1796749098526,"nama":"Tabungan","nom":10000000}
   ],
   "bills": [],
   "target": {"id":1796749098526,"nama":"Tabungan","nom":10000000},
-  "data": []
+  "data": [
+    {"id":1796749110675,"jenis":"out","nom":200000,"ket":"Isi Target: Tabungan","kat":"Tabungan","subKat":"Target Nabung","targetId":1796749098526,"account":"Bank","tgl":"2026-12-08"}
+  ]
 }
