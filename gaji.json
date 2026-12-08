@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T16:03:57.569Z",
+  "updatedAt": "2026-12-08T16:05:15.475Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
     {"id":1796745468143,"nama":"tabungan","nom":10000000}
@@ -7,6 +7,8 @@
   "bills": [],
   "target": {"id":1796745468143,"nama":"tabungan","nom":10000000},
   "data": [
+    {"id":1796745914963,"jenis":"move","nom":300000,"from":"Keinginan","kat":"Keinginan → Tabungan","ket":"Tutup buku 2026-12 (Sisa Keinginan)","tgl":"2026-12-08"},
+    {"id":1796745914962,"jenis":"move","nom":495000,"from":"Kebutuhan","kat":"Kebutuhan → Tabungan","ket":"Tutup buku 2026-12 (Sisa Kebutuhan)","tgl":"2026-12-08"},
     {"id":1796745675414,"jenis":"out","nom":200000,"ket":"Isi Target: tabungan","kat":"Tabungan","subKat":"Target Nabung","targetId":1796745468143,"account":"Bank","tgl":"2026-12-08"},
     {"id":1796745660822,"jenis":"in","nom":200000,"ket":"Gaji / Pemasukan","splitMode":"direct","directTo":"Tabungan","ratios":null,"kat":"100% → Tabungan","account":"Bank","tgl":"2026-12-08"},
     {"id":1796745560150,"jenis":"out","nom":5000,"ket":"Pengeluaran","kat":"Kebutuhan","subKat":"Jajan","account":"E-Wallet","tgl":"2026-12-08"},
