@@ -1,1 +1,65 @@
-
+{
+  "updatedAt": "2026-12-08T14:23:06.546Z",
+  "settings": {
+    "ratios": {
+      "Kebutuhan": 50,
+      "Keinginan": 30,
+      "Tabungan": 20
+    },
+    "theme": "emerald",
+    "payday": 25
+  },
+  "targets": [
+    {
+      "id": 1796736193246,
+      "nama": "tabungan",
+      "nom": 200000
+    }
+  ],
+  "bills": [],
+  "debts": [],
+  "target": {
+    "id": 1796736193246,
+    "nama": "tabungan",
+    "nom": 200000
+  },
+  "data": [
+    {
+      "id": 1796739249150,
+      "jenis": "in",
+      "nom": 220,
+      "ket": "Pelunasan Piutang: Pacar",
+      "splitMode": "direct",
+      "directTo": "Kebutuhan",
+      "ratios": null,
+      "kat": "100% → Kebutuhan",
+      "account": "Bank",
+      "tgl": "2026-12-08"
+    },
+    {
+      "jenis": "move",
+      "nom": 495000,
+      "from": "Kebutuhan",
+      "kat": "Kebutuhan → Tabungan",
+      "ket": "Pindah sisa Kebutuhan ke Tabungan",
+      "tgl": "2026-12-08",
+      "id": 1796734543396
+    },
+    {
+      "jenis": "out",
+      "nom": 5000,
+      "ket": "minum",
+      "kat": "Kebutuhan",
+      "tgl": "2026-12-08",
+      "id": 1796734453077
+    },
+    {
+      "jenis": "in",
+      "nom": 1000000,
+      "ket": "gaji tanggal 8",
+      "kat": "50/30/20",
+      "tgl": "2026-12-08",
+      "id": 1796734415382
+    }
+  ]
+}
