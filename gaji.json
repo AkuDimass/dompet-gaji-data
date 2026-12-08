@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T17:28:47.119Z",
+  "updatedAt": "2026-12-08T17:29:26.607Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
     {"id":1796750670060,"nama":"Tabungan","nom":10000000}
@@ -7,6 +7,7 @@
   "bills": [],
   "target": {"id":1796750670060,"nama":"Tabungan","nom":10000000},
   "data": [
+    {"id":1796750966205,"jenis":"out","nom":5000,"ket":"Pengeluaran","kat":"Kebutuhan","subKat":"Jajan","account":"Bank","tgl":"2026-12-09"},
     {"id":1796750926744,"jenis":"acct_move","nom":50000,"fromAcct":"Bank","toAcct":"E-Wallet","kat":"Bank → E-Wallet","ket":"Top up dana","tgl":"2026-12-08"},
     {"id":1796750828651,"jenis":"in","nom":1171800,"ket":"Gaji tanggal 8","splitMode":"split","directTo":null,"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"kat":"50/30/20","account":"Bank","tgl":"2026-12-08"},
     {"id":1796750670061,"jenis":"out","nom":200000,"ket":"Tutup Buku 2026-12 → Tabungan Tutup Buku","kat":"Tabungan","subKat":"Target Nabung","targetId":1796750670060,"tgl":"2026-12-09","archived":true},
