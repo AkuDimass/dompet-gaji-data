@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T14:52:27.100Z",
+  "updatedAt": "2026-12-08T14:53:13.016Z",
   "settings": {
     "ratios": {
       "Kebutuhan": 50,
@@ -26,6 +26,24 @@
     "nom": 200000
   },
   "data": [
+    {
+      "id": 1796741591604,
+      "jenis": "move",
+      "nom": 900000,
+      "from": "Keinginan",
+      "kat": "Keinginan → Tabungan",
+      "ket": "Tutup buku 2026-12 (Sisa Keinginan)",
+      "tgl": "2026-12-08"
+    },
+    {
+      "id": 1796741591603,
+      "jenis": "move",
+      "nom": 1000220,
+      "from": "Kebutuhan",
+      "kat": "Kebutuhan → Tabungan",
+      "ket": "Tutup buku 2026-12 (Sisa Kebutuhan)",
+      "tgl": "2026-12-08"
+    },
     {
       "id": 1796741546493,
       "jenis": "in",
