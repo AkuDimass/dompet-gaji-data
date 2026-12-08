@@ -1,8 +1,10 @@
 {
-  "updatedAt": "2026-12-08T16:56:30.348Z",
+  "updatedAt": "2026-12-08T16:58:19.047Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
-  "targets": [],
+  "targets": [
+    {"id":1796749098526,"nama":"Tabungan","nom":10000000}
+  ],
   "bills": [],
-  "target": null,
+  "target": {"id":1796749098526,"nama":"Tabungan","nom":10000000},
   "data": []
 }
