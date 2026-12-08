@@ -1,8 +1,10 @@
 {
-  "updatedAt": "2026-12-08T17:19:08.160Z",
+  "updatedAt": "2026-12-08T17:24:15.358Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [],
   "bills": [],
   "target": null,
-  "data": []
+  "data": [
+    {"id":1796750654856,"jenis":"in","nom":200000,"ket":"Tabungan sebelumnya","splitMode":"direct","directTo":"Tabungan","ratios":null,"kat":"100% → Tabungan","account":"Bank","tgl":"2026-12-09"}
+  ]
 }
