@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T00:45:16.547Z",
+  "updatedAt": "2026-12-09T05:40:14.641Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"ocean","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
     {"id":1796750670060,"nama":"Tabungan","nom":10000000}
@@ -7,6 +7,7 @@
   "bills": [],
   "target": {"id":1796750670060,"nama":"Tabungan","nom":10000000},
   "data": [
+    {"id":1796794814046,"jenis":"out","nom":20000,"ket":"beli bensin","kat":"Kebutuhan","subKat":"Lainnya","account":"Bank","tgl":"2026-12-08"},
     {"id":1796752555286,"jenis":"out","nom":234360,"ket":"Isi Target: Tabungan","kat":"Tabungan","subKat":"Target Nabung","targetId":1796750670060,"account":"Bank","tgl":"2026-12-08"},
     {"id":1796752413798,"jenis":"out","nom":3000,"ket":"Nambah uang kurang beli shampo","kat":"Kebutuhan","subKat":"Lainnya","account":"Cash","tgl":"2026-12-08"},
     {"id":1796751685064,"jenis":"out","nom":20000,"ket":"Di pinjem mona","kat":"Kebutuhan","subKat":"Lainnya","account":"E-Wallet","tgl":"2026-12-08"},
