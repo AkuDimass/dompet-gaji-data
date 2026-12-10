@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:46:39.615Z",
+  "updatedAt": "2026-12-10T05:33:31.964Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"emerald","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
     {"id":1796750670060,"nama":"Tabungan","nom":10000000}
@@ -7,6 +7,7 @@
   "bills": [],
   "target": {"id":1796750670060,"nama":"Tabungan","nom":10000000},
   "data": [
+    {"id":1796880811553,"jenis":"out","nom":11000,"ket":"Beli minum eskrim","kat":"Kebutuhan","subKat":"Jajan","account":"Cash","tgl":"2026-12-10"},
     {"id":1796874213499,"jenis":"out","nom":11200,"ket":"Beli salonpas","kat":"Keinginan","subKat":"Belanja","account":"Bank","tgl":"2026-12-10"},
     {"id":1796874107376,"jenis":"out","nom":12000,"ket":"Beli snack di warung","kat":"Kebutuhan","subKat":"Jajan","account":"Bank","tgl":"2026-12-10"},
     {"id":1796833099972,"jenis":"out","nom":23809,"ket":"Tiktok view","kat":"Keinginan","subKat":"Lainnya","account":"E-Wallet","tgl":"2026-12-09"},
