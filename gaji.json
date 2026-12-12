@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T17:18:21.450Z",
+  "updatedAt": "2026-12-12T17:19:05.047Z",
   "settings": {"ratios":{"Kebutuhan":50,"Keinginan":30,"Tabungan":20},"theme":"emerald","payday":25,"pinHash":"58d438a938f27b35","pinLen":6,"pinDisabled":false},
   "targets": [
     {"id":1796750670060,"nama":"Tabungan","nom":10000000}
@@ -7,6 +7,7 @@
   "bills": [],
   "target": {"id":1796750670060,"nama":"Tabungan","nom":10000000},
   "data": [
+    {"id":1797095944581,"jenis":"out","nom":4000,"ket":"Beli eskrim","kat":"Kebutuhan","subKat":"Jajan","account":"Cash","tgl":"2026-12-13"},
     {"id":1797095888968,"jenis":"out","nom":48000,"ket":"Makn sama mona","kat":"Kebutuhan","subKat":"Makan","account":"Bank","tgl":"2026-12-12"},
     {"id":1797095871743,"jenis":"out","nom":20000,"ket":"Jajan sama mona","kat":"Kebutuhan","subKat":"Jajan","account":"Cash","tgl":"2026-12-12"},
     {"id":1796982675141,"jenis":"out","nom":20000,"ket":"Beli bensin","kat":"Kebutuhan","subKat":"Transport","account":"Cash","tgl":"2026-12-10"},
